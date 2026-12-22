@@ -35,6 +35,4 @@ The executable is `target/release/TacticPadRust.exe`.
 
 Projects use JSON with `format_version: 1`. Logo bytes are base64-embedded so the project does not depend on the original image path. The executable remains usable offline; its runtime has no license or trial service.
 
-## Reconstruction limits
 
-The supplied executable is a 32-bit native Delphi/VCL PE. Its launch did not expose a visible window in the inspection environment. The form resources statically identify the board, team editor, roster, reserve, match, and drawing controls, but the behavior of the original event handlers could not be observed. This app is an independent implementation of the user-approved feature outline, not a claim of byte-for-byte or complete behavioral equivalence.
