@@ -2,6 +2,8 @@
 
 A new, standalone football tactics board written in Rust. It is developed alongside the supplied `TacticPad.exe`; it does not patch or depend on that binary, copy its code, or include a trial, account check, or license gate.
 
+![TacticPad Rust preview](assets/tacticpad-preview.jpg)
+
 ## Included in the first build
 
 - Two teams, each with eleven starting players and seven reserves.
